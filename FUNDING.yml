@@ -1,0 +1,5 @@
+# Default funding links for all of @pasuay's repositories.
+# GitHub reads this from the special `.github` repo and shows it as the Sponsor
+# button on every repo that doesn't define its own .github/FUNDING.yml.
+github: [pasuay]              # GitHub Sponsors — pending approval (button 404s until live)
+buy_me_a_coffee: OU8KYl6MSh   # Buy Me a Coffee — pending approval
